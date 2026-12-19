@@ -1,0 +1,9 @@
+weekStr1 = "星期一星期二星期三星期四星期五星期六星期日"
+weekStr2 = "一二三四五六日"
+weekId = int(input("请输入今天的星期数字："))
+
+if 1 <= weekId <= 7:
+    print("今天是" + weekStr1[(weekId - 1) * 3 : weekId * 3])
+    print("今天是星期" + weekStr2[weekId - 1])
+else:
+    print("重新写")
